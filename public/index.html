@@ -65,12 +65,41 @@
                 background-color: rgba(255,255,255,0.1);
             }
 
+            .input-container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+                
+            }
+
+            .input-container label {
+                display: inline-block;
+                width: 80px;
+                text-align: right;
+                margin-right: 5px;
+            }
+
+
+            input[type="text"]{
+                max-width: 150px;
+                
+            }
+
         </style>
     </head> 
     <body>
         <div class="container">
             
             <h1>Weather Forecast</h1>
+
+            <div class="input-container">
+                <label for="latitude">Latitude: </label>
+                <input type="text" id="latitude" name="latitude">
+
+                <label for="longitude">Longitude:</label>
+                <input type="text" id="longitude" name="longitude">
+            </div>
 
             <div class="section coordinates">
                 <p><span class="label">Getting weather forecast for coordinates: </span>  (40.7128, -74.0060)</p>
