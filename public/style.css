@@ -8,8 +8,10 @@ body {
 }
 
 .container {
+    display: grid;
+    gap: 20px;
     font-family: Arial, Helvetica, sans-serif;
-    max-width: 700px;
+    max-width: 700px;   
     background-color: rgb(5, 4, 10);
     color: white;
     margin: 50px auto;
@@ -47,6 +49,20 @@ h1{
     color: rgb(24, 154, 98);
     font-weight: bold;
 }
+
+.forecast-grid{
+    display: grid;
+    grid-template-columns: 1 fr;
+    gap: 20px;
+
+}
+
+@media (min-width: 768px) {
+    .forecast-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
 
 .forecast{
     padding: 10px;

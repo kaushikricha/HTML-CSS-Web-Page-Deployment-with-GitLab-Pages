@@ -8,6 +8,12 @@
         <title>Weather Forecast</title>
         <link rel="stylesheet" href="style.css">
 
+        <style>
+            .forecast-period{
+                color: rgb(36, 27, 27);
+                background-color: rgb(218, 224, 126);
+            }
+        </style>
     </head> 
     <body>
 
@@ -26,7 +32,7 @@
             </div>
 
             <div class="section coordinates">
-                <p><span class="label">Getting weather forecast for coordinates: </span>  (40.7128, -74.0060)</p>
+                <p style="font-style: normal;"><span class="label">Getting weather forecast for coordinates: </span>  (40.7128, -74.0060)</p>
                 <p><span class="label">Office: </span>  OKX</p>
                 <p><span class="label">Grid: </span>  (33,37)</p>
                 <p><span class="label">Found 14 Forecast Periods </span></p>
@@ -35,7 +41,7 @@
                 <a href="https://en.wikipedia.org/wiki/Weather" target="_blank" class="wiki-link"> Learn more about weather</a>
             </div>
 
-            <div class="section forecast">
+            <div class="section forecast" style="background-color: rgb(22, 91, 22); color: white;">
                 <h3><span class="label">Weather forecast </span> for (40.7128, -74.0660)</h3>
                 <p><span class="label">Office:  </span>OKX</p>
                 <p><span class="label">Grid:  </span>(33,37)</p>
@@ -44,6 +50,7 @@
                 <p><span class="label">Wind:</span> 12 km/h</p>
             </div>
 
+                <div class="forecast-grid">
                 <div class="section forecast-period">
                     <h3>Tonight</h3>
                     <p><span class="label">Temperature:  </span> 45&deg;F </p>
@@ -56,6 +63,7 @@
                     <p><span class="label">Temperature:  </span> 52&deg;F </p>
                     <p><span class="label">Wind:  </span> 8 mph W</p>
                     <p><span class="label">Forecast:  </span> Sunny</p>
+                </div>
                 </div>
             
         </div>
