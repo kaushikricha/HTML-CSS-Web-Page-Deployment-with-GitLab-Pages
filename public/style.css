@@ -52,7 +52,7 @@ h1{
 
 .forecast-grid{
     display: grid;
-    grid-template-columns: 1 fr;
+    grid-template-columns: 1fr;
     gap: 20px;
 
 }
@@ -108,4 +108,32 @@ input[type="text"]{
 
 }
 
+:root{
+    --o-animation-duration: 2s;
+    --scale-size: 1.05;
+}
+
+@keyframes pulse{
+    0% {transform: scale(1); }
+    50% { transform: scale(var(--scale-size)); }
+    100% { transform: scale(1); }
+}
+
+
+.wiki-link{
+    animation: pulse var(--o-animation-duration) ease-in-out infinite;
+    display: inline-block;
+
+}
+
+
+@keyframes fade {
+    0% {opacity: 0.7;}
+    50% {opacity: 1;}
+    100% {opacity: 0.7;}
     
+} 
+
+.forecast-period {
+    animation: fade 3s ease-in-out infinite;
+}
